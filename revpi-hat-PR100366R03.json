@@ -6,6 +6,6 @@
     "pid": 366,
     "prev": 3,
     "pver": 103,
-    "dtstr": "core-se-2026",
+    "dtstr": "revpi-core-se-2026",
     "include": "revpi-core-se-2022.json"
 }

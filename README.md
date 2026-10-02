@@ -41,27 +41,27 @@ Device specific JSON templates for RevPi HAT EEPROM generation
 | [RevPi Core S 8GB](revpi-hat-PR100359R01.json) | KUNBUS GmbH | PR100359 | R01 | 1 | revpi-core-s-2022 |
 | [RevPi Core S 8GB](revpi-hat-PR100359R02.json) | KUNBUS GmbH | PR100359 | R02 | 1 | revpi-core-s-2022 |
 | [RevPi Core S 8GB](revpi-hat-PR100359R03.json) | KUNBUS GmbH | PR100359 | R03 | 1 | revpi-core-s-2022 |
-| [RevPi Core S 8GB](revpi-hat-PR100359R04.json) | KUNBUS GmbH | PR100359 | R04 | 1 | core-s-2026 |
+| [RevPi Core S 8GB](revpi-hat-PR100359R04.json) | KUNBUS GmbH | PR100359 | R04 | 1 | revpi-core-s-2026 |
 | [RevPi Core S 16GB](revpi-hat-PR100360R01.json) | KUNBUS GmbH | PR100360 | R01 | 1 | revpi-core-s-2022 |
 | [RevPi Core S 16GB](revpi-hat-PR100360R02.json) | KUNBUS GmbH | PR100360 | R02 | 1 | revpi-core-s-2022 |
 | [RevPi Core S 16GB](revpi-hat-PR100360R03.json) | KUNBUS GmbH | PR100360 | R03 | 1 | revpi-core-s-2022 |
-| [RevPi Core S 16GB](revpi-hat-PR100360R04.json) | KUNBUS GmbH | PR100360 | R04 | 1 | core-s-2026 |
+| [RevPi Core S 16GB](revpi-hat-PR100360R04.json) | KUNBUS GmbH | PR100360 | R04 | 1 | revpi-core-s-2026 |
 | [RevPi Core S 32GB](revpi-hat-PR100361R01.json) | KUNBUS GmbH | PR100361 | R01 | 1 | revpi-core-s-2022 |
 | [RevPi Core S 32GB](revpi-hat-PR100361R02.json) | KUNBUS GmbH | PR100361 | R02 | 1 | revpi-core-s-2022 |
 | [RevPi Core S 32GB](revpi-hat-PR100361R03.json) | KUNBUS GmbH | PR100361 | R03 | 1 | revpi-core-s-2022 |
-| [RevPi Core S 32GB](revpi-hat-PR100361R04.json) | KUNBUS GmbH | PR100361 | R04 | 1 | core-s-2026 |
+| [RevPi Core S 32GB](revpi-hat-PR100361R04.json) | KUNBUS GmbH | PR100361 | R04 | 1 | revpi-core-s-2026 |
 | [RevPi Core SE 8GB](revpi-hat-PR100365R00.json) | KUNBUS GmbH | PR100365 | R00 | 1 | revpi-core-se-2022 |
 | [RevPi Core SE 8GB](revpi-hat-PR100365R01.json) | KUNBUS GmbH | PR100365 | R01 | 1 | revpi-core-se-2022 |
 | [RevPi Core SE 8GB](revpi-hat-PR100365R02.json) | KUNBUS GmbH | PR100365 | R02 | 1 | revpi-core-se-2022 |
-| [RevPi Core SE 8GB](revpi-hat-PR100365R03.json) | KUNBUS GmbH | PR100365 | R03 | 1 | core-se-2026 |
+| [RevPi Core SE 8GB](revpi-hat-PR100365R03.json) | KUNBUS GmbH | PR100365 | R03 | 1 | revpi-core-se-2026 |
 | [RevPi Core SE 16GB](revpi-hat-PR100366R00.json) | KUNBUS GmbH | PR100366 | R00 | 1 | revpi-core-se-2022 |
 | [RevPi Core SE 16GB](revpi-hat-PR100366R01.json) | KUNBUS GmbH | PR100366 | R01 | 1 | revpi-core-se-2022 |
 | [RevPi Core SE 16GB](revpi-hat-PR100366R02.json) | KUNBUS GmbH | PR100366 | R02 | 1 | revpi-core-se-2022 |
-| [RevPi Core SE 16GB](revpi-hat-PR100366R03.json) | KUNBUS GmbH | PR100366 | R03 | 1 | core-se-2026 |
+| [RevPi Core SE 16GB](revpi-hat-PR100366R03.json) | KUNBUS GmbH | PR100366 | R03 | 1 | revpi-core-se-2026 |
 | [RevPi Core SE 32GB](revpi-hat-PR100367R00.json) | KUNBUS GmbH | PR100367 | R00 | 1 | revpi-core-se-2022 |
 | [RevPi Core SE 32GB](revpi-hat-PR100367R01.json) | KUNBUS GmbH | PR100367 | R01 | 1 | revpi-core-se-2022 |
 | [RevPi Core SE 32GB](revpi-hat-PR100367R02.json) | KUNBUS GmbH | PR100367 | R02 | 1 | revpi-core-se-2022 |
-| [RevPi Core SE 32GB](revpi-hat-PR100367R03.json) | KUNBUS GmbH | PR100367 | R03 | 1 | core-se-2026 |
+| [RevPi Core SE 32GB](revpi-hat-PR100367R03.json) | KUNBUS GmbH | PR100367 | R03 | 1 | revpi-core-se-2026 |
 | [RevPi Flat S 32GB](revpi-hat-PR100371R00.json) | KUNBUS GmbH | PR100371 | R00 | 1 | revpi-flat-s-2022 |
 | [RevPi Flat S 32GB](revpi-hat-PR100371R01.json) | KUNBUS GmbH | PR100371 | R01 | 1 | revpi-flat-s-2022 |
 | [RevPi Flat S 32GB](revpi-hat-PR100371R02.json) | KUNBUS GmbH | PR100371 | R02 | 1 | revpi-flat-s-2022 |
@@ -161,8 +161,8 @@ Device specific JSON templates for RevPi HAT EEPROM generation
 | [RevPi Connect 5 2x CAN WLAN 32/8GB](revpi-hat-PR100420R02.json) | KUNBUS GmbH | PR100420 | R02 | 1 | revpi-connect5-can-can |
 | [RevPi Connect 4 32/8GB (OEM)](revpi-hat-PR100426R00.json) | KUNBUS GmbH | PR100426 | R00 | 1 | revpi-connect4 |
 | [RevPi Connect 5 2x CAN 64/8GB](revpi-hat-PR100427R00.json) | KUNBUS GmbH | PR100427 | R00 | 1 | revpi-connect5-can-can |
-| [RevPi Core S 64GB](revpi-hat-PR100430R00.json) | KUNBUS GmbH | PR100430 | R00 | 1 | core-s-2026 |
-| [RevPi Core SE 64GB](revpi-hat-PR100431R00.json) | KUNBUS GmbH | PR100431 | R00 | 1 | core-se-2026 |
+| [RevPi Core S 64GB](revpi-hat-PR100430R00.json) | KUNBUS GmbH | PR100430 | R00 | 1 | revpi-core-s-2026 |
+| [RevPi Core SE 64GB](revpi-hat-PR100431R00.json) | KUNBUS GmbH | PR100431 | R00 | 1 | revpi-core-se-2026 |
 | [RevPi Flat S 64GB](revpi-hat-PR100432R00.json) | KUNBUS GmbH | PR100432 | R00 | 1 | revpi-flat-s-2025 |
 | [RevPi Connect 4 16/2GB](revpi-hat-PR100433R00.json) | KUNBUS GmbH | PR100433 | R00 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 WLAN 16/2GB](revpi-hat-PR100434R00.json) | KUNBUS GmbH | PR100434 | R00 | 1 | revpi-connect4-2026 |

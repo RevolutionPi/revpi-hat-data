@@ -15,6 +15,18 @@ IGNORE_VERSION_CHECK = []
 revpi_hat_templates = sorted(glob.glob("./revpi-hat-PR*.json"))
 
 
+@pytest.mark.parametrize("template", sorted(glob.glob("./revpi-hat-*.json")))
+def test_overlay_name_prefix(template: str) -> None:
+    """Require the RevPi prefix used by installed overlay filenames."""
+    with open(template, "r") as f:
+        template_data = json.load(f)
+
+    overlay = template_data["dtstr"]
+    assert overlay.startswith("revpi-"), (
+        f"{template}: overlay name {overlay!r} must start with 'revpi-'"
+    )
+
+
 @pytest.fixture(scope="session")
 def schema() -> object:
     """Fetch schema file from repo and return schema object.

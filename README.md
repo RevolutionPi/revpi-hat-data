@@ -168,13 +168,21 @@ Device specific JSON templates for RevPi HAT EEPROM generation
 | [RevPi Core SE 64GB](revpi-hat-PR100431R00.json) | KUNBUS GmbH | PR100431 | R00 | 1 | revpi-core-se-2026 |
 | [RevPi Flat S 64GB](revpi-hat-PR100432R00.json) | KUNBUS GmbH | PR100432 | R00 | 1 | revpi-flat-s-2025 |
 | [RevPi Connect 4 16/2GB](revpi-hat-PR100433R00.json) | KUNBUS GmbH | PR100433 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 16/2GB](revpi-hat-PR100433R01.json) | KUNBUS GmbH | PR100433 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 WLAN 16/2GB](revpi-hat-PR100434R00.json) | KUNBUS GmbH | PR100434 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 WLAN 16/2GB](revpi-hat-PR100434R01.json) | KUNBUS GmbH | PR100434 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 64/2GB](revpi-hat-PR100435R00.json) | KUNBUS GmbH | PR100435 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 64/2GB](revpi-hat-PR100435R01.json) | KUNBUS GmbH | PR100435 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 WLAN 64/2GB](revpi-hat-PR100436R00.json) | KUNBUS GmbH | PR100436 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 WLAN 64/2GB](revpi-hat-PR100436R01.json) | KUNBUS GmbH | PR100436 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 64/4GB](revpi-hat-PR100437R00.json) | KUNBUS GmbH | PR100437 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 64/4GB](revpi-hat-PR100437R01.json) | KUNBUS GmbH | PR100437 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 WLAN 64/4GB](revpi-hat-PR100438R00.json) | KUNBUS GmbH | PR100438 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 WLAN 64/4GB](revpi-hat-PR100438R01.json) | KUNBUS GmbH | PR100438 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 64/8GB](revpi-hat-PR100439R00.json) | KUNBUS GmbH | PR100439 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 64/8GB](revpi-hat-PR100439R01.json) | KUNBUS GmbH | PR100439 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 WLAN 64/8GB](revpi-hat-PR100440R00.json) | KUNBUS GmbH | PR100440 | R00 | 2 | revpi-connect4 |
+| [RevPi Connect 4 WLAN 64/8GB](revpi-hat-PR100440R01.json) | KUNBUS GmbH | PR100440 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 5 64/4GB](revpi-hat-PR100441R00.json) | KUNBUS GmbH | PR100441 | R00 | 1 | revpi-connect5 |
 | [RevPi Connect 5 WLAN 64/4GB](revpi-hat-PR100442R00.json) | KUNBUS GmbH | PR100442 | R00 | 1 | revpi-connect5 |
 | [RevPi Connect 5 CAN 64/4GB](revpi-hat-PR100443R00.json) | KUNBUS GmbH | PR100443 | R00 | 1 | revpi-connect5-can |

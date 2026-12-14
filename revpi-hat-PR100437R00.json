@@ -1,12 +1,12 @@
 {
     "version": 1,
-    "eeprom_data_version": 1,
+    "eeprom_data_version": 2,
     "vstr": "KUNBUS GmbH",
     "pstr": "RevPi Connect 4 64/4GB",
     "pid": 437,
     "prev": 0,
     "pver": 100,
-    "dtstr": "revpi-connect4-2026",
+    "dtstr": "revpi-connect4",
     "gpiobanks": [
         {
             "drive": "8mA",

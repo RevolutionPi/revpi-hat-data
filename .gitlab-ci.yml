@@ -11,7 +11,12 @@ test:
   tags:
     - self-hosted
     - host-arm64
+  variables:
+    # the data version check compares against the last release tag
+    GIT_DEPTH: "0"
   script:
+    - git config --global --add safe.directory "$CI_PROJECT_DIR"
+    - git fetch --tags --quiet
     - python3 -m pip install --upgrade pip
     - if [ -f tests/requirements.txt ]; then pip install -r tests/requirements.txt; fi
     - pytest -v --junit-xml report.xml

@@ -168,8 +168,6 @@ Device specific JSON templates for RevPi HAT EEPROM generation
 | [RevPi Connect 4 WLAN 16/2GB](revpi-hat-PR100434R01.json) | KUNBUS GmbH | PR100434 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 64/2GB](revpi-hat-PR100435R00.json) | KUNBUS GmbH | PR100435 | R00 | 2 | revpi-connect4 |
 | [RevPi Connect 4 64/2GB](revpi-hat-PR100435R01.json) | KUNBUS GmbH | PR100435 | R01 | 1 | revpi-connect4-2026 |
-| [RevPi Connect 4 WLAN 64/2GB](revpi-hat-PR100436R00.json) | KUNBUS GmbH | PR100436 | R00 | 2 | revpi-connect4 |
-| [RevPi Connect 4 WLAN 64/2GB](revpi-hat-PR100436R01.json) | KUNBUS GmbH | PR100436 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 64/4GB](revpi-hat-PR100437R00.json) | KUNBUS GmbH | PR100437 | R00 | 2 | revpi-connect4 |
 | [RevPi Connect 4 64/4GB](revpi-hat-PR100437R01.json) | KUNBUS GmbH | PR100437 | R01 | 1 | revpi-connect4-2026 |
 | [RevPi Connect 4 WLAN 64/4GB](revpi-hat-PR100438R00.json) | KUNBUS GmbH | PR100438 | R00 | 2 | revpi-connect4 |
